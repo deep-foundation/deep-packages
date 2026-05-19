@@ -1,0 +1,27 @@
+{
+  "name": "@deep-foundation/issues-manager-bot",
+  "version": "0.1.0",
+  "description": "MVP GitHub and Discord bot for proposing rewarding issues, checking blockers, and avoiding duplicate task allocation.",
+  "type": "module",
+  "bin": {
+    "deep-issues-manager-bot": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "github",
+    "discord",
+    "issues",
+    "bot",
+    "deep-foundation"
+  ],
+  "license": "MIT"
+}
